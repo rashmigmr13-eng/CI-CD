@@ -16,6 +16,6 @@ spec:
     spec:
       containers:
       - name: go-web-app
-        image: pranavpk0107/microdegree
+        image: rashmidevops1/ci-cd-app:latest  # <-- Updated image
         ports:
         - containerPort: 8080
